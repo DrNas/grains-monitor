@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "channel": "Grain Markets and Other Stuff",
+  "title": "22-Cent Soybean Rally + John Deere Calls Equipment Market Bottom",
+  "url": "https://www.youtube.com/watch?v=xq689zbnY0A",
+  "published": "2026-11-30",
+  "sections": [
+    {"topic": "Overnight", "bullets": [
+      "Mar corn −1.75c at 4.61¼; Jan beans +2.25c at 12.68½",
+      "Mar CBOT wheat +8.25c at 5.99¼; KC +10.5c at 6.46½; MGEX +6.5c at 6.60"
+    ]},
+    {"topic": "Price action", "bullets": [
+      "Fri: Jan beans +~22c to ~12.66; Mar corn +~7c to ~4.63; wheat higher",
+      "Bean gap open at 12.47¼; Joe sees a ~13.50 test as plausible",
+      "Meal leading (“meal rally is a real rally”); gap ~357.20",
+      "Corn gap 4.57; resistance 4.66 (Fri high) up to the Aug low (~4.73)",
+      "SRW still weak; Black Sea not the driver"
+    ]},
+    {"topic": "Broad commodities / funds", "bullets": [
+      "Black Friday bid: silver +7.8%, palladium +5.8%, platinum +5.6%, copper +3.3%, gold +2.9%, sugar +2.3%, beans +1.8%, corn +1.4%",
+      "Bloomberg Commodity Index +~0.7% on the week, a weekly reversal off fresh lows",
+      "Index fund rebalance coming (details only in their premium content)"
+    ]},
+    {"topic": "Brazil FX (main driver)", "bullets": [
+      "BRL rallied after Lula named a market-friendly banker as finance minister",
+      "Real +2% Fri, +7.1% on the week (best since 2020); BRL futures +5% Fri",
+      "Long swap rates fell sharply; traders unwound 2027 central bank hike bets; still want fiscal reform",
+      "A weak BRL had pressured beans since the October election"
+    ]},
+    {"topic": "South America weather", "bullets": [
+      "Mato Grosso (~25–30% of Brazil beans) at ~87% of normal November rain; El Niño fears eased; some yield loss vs last year still expected",
+      "South (Paraná) too wet; above-normal rain in the 1–7 and 8–14 day outlooks",
+      "Joe: the rally may partly price southern Brazil excess-moisture risk",
+      "Brazil ≈ 42% of world soy output, 61% of exports"
+    ]},
+    {"topic": "Exports (week to Nov 19)", "bullets": [
+      "Beans 28 mbu (−50% w/w, below estimates); corn 76 mbu (+21% w/w, top of estimates); wheat 21 mbu (+64% w/w, above estimates)",
+      "Commitments vs last year: corn −27% (USDA number may be too high), beans +63% (USDA may raise again), wheat −29%"
+    ]},
+    {"topic": "China", "bullets": [
+      "Reuters: China likely bought another 0.9–1.2 MMT of US beans for Dec–Feb; flash sales likely"
+    ]},
+    {"topic": "Ethanol", "bullets": [
+      "Output 1.13 mb/d, a seasonal record; stocks 25.25 mb (+15% y/y, highest since late April); margins +30–50c"
+    ]},
+    {"topic": "US crop / drought", "bullets": [
+      "Drought worsening in KY, IN, IL, MI, WI; extreme drought in southern Illinois",
+      "Area in drought: corn 27%, beans 36%, winter wheat 51%",
+      "Harvest about done; market focused on South America; winter wheat condition seen above average"
+    ]},
+    {"topic": "John Deere", "bullets": [
+      "CEO calls 2026 the equipment bottom with a 2027 recovery; FY27 net income guidance $4.5–5.25B vs $6.1B estimate",
+      "DE +40%+ YTD vs S&P <7%"
+    ]},
+    {"topic": "Cattle / macro", "bullets": [
+      "Fri: live cattle +0.88 to ~+1.45; feeders +2.93 to +3.68",
+      "Mon AM: S&P +0.4%, Nasdaq ~+1%, Treasuries flat, Feb WTI +55c ~82.51",
+      "No Fed or US rates talk; the only rates angle was Brazil"
+    ]}
+  ],
+  "flags": [
+    "Corn resistance captioned “573”, likely 4.73",
+    "“buck 455” read as +1.455",
+    "Meal “35720” = 357.20"
+  ]
+}
